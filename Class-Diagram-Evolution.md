@@ -1,4 +1,4 @@
-**The Original Idea**
+# The Original Idea
 
-![](http://imgur.com/huHVEff)
+![http://i.imgur.com/huHVEff.png](http://i.imgur.com/huHVEff.png)
 
